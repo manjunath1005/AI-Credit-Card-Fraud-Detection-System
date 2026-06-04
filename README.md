@@ -178,7 +178,7 @@ AI-Credit-Card-Fraud-Detection-System/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/AI-Credit-Card-Fraud-Detection-System.git
+git clone https://github.com/manjunath1005/AI-Credit-Card-Fraud-Detection-System.git
 ```
 
 Move into the project directory:
